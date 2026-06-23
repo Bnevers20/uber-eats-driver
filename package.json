@@ -1,0 +1,36 @@
+{
+  "name": "uber-eats-driver",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-first PWA replicating an Uber Eats driver delivery flow with a multi-restaurant offer feed, scan checkout, and tracking admin.",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/generate-icons.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.108.1",
+    "@types/leaflet": "^1.9.21",
+    "@zxing/browser": "^0.2.0",
+    "@zxing/library": "^0.22.0",
+    "jsbarcode": "^3.12.1",
+    "leaflet": "^1.9.4",
+    "next": "^15.3.9",
+    "next-pwa": "^5.6.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/jsbarcode": "^3.11.4",
+    "@types/node": "^20",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

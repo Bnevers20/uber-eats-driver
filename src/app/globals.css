@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mobile-first reset — pin the page to the device width and stop the
+ * iOS rubber-band scroll from exposing white edges. */
+html, body {
+  background: #f3f4f6;
+  color: #111827;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* When installed to the iPhone home screen we get safe-area insets;
+ * pad the bottom nav region so the fixed bar clears the home indicator. */
+:root {
+  --safe-bottom: env(safe-area-inset-bottom);
+}
+
+/* When a full-bleed screen (e.g. the Spark-style exit pass) sets this
+ * class on <body>, the (app) layout's BottomNav opts out so the page
+ * reads as a real takeover. */
+body.hide-bottom-nav nav[aria-label="Primary"] { display: none; }
